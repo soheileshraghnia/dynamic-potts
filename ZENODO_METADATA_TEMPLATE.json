@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "upload_type": "software",
+    "title": "dynamic_potts: Dynamic Potts (categorical) probabilistic network modeling",
+    "description": "Pre-release template for the dynamic_potts software accompanying a tutorial on nominal-state dynamics in psychology. Replace all author metadata and finalize version/URL before publication.",
+    "creators": [
+      {
+        "name": "REPLACE WITH VERIFIED AUTHOR NAME(S) BEFORE RELEASE"
+      }
+    ],
+    "keywords": [
+      "Potts model",
+      "categorical data",
+      "network dynamics",
+      "network psychometrics",
+      "psychology"
+    ],
+    "license": "MIT",
+    "version": "0.2.2"
+  }
+}

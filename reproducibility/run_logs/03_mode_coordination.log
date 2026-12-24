@@ -1,0 +1,11 @@
+/mnt/data/Dynamic_Potts_Tutorial_Submission_Package_2026-10-28/02_GitHub_Repository/src/dynamic_potts/visualization.py:65: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+Team-consensus time fraction: 0.348
+PL estimate of beta*J (true 1.4*J):
+[[0.   1.27 0.26 0.17 0.74]
+ [1.27 0.   0.43 0.3  0.48]
+ [0.26 0.43 0.   1.26 0.57]
+ [0.17 0.3  1.26 0.   0.7 ]
+ [0.74 0.48 0.57 0.7  0.  ]]
+edge A-B: true 1.260, estimated 1.271
+Figure (case study 2) saved.

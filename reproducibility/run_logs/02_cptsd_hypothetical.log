@@ -1,0 +1,11 @@
+Figure 3 saved.
+Figure 4 saved.
+stay probabilities per process: [0.459 0.462 0.456 0.464 0.441 0.452]
+Figure 5 saved: mean-field bistability, not simulated network hysteresis.
+Figure 6 saved.
+Exact CPTSD cluster enumeration (matches companion article Figure 8):
+  Weak overall (kappa_w=0.5, kappa_b=0.25): P(PTSD coherent)=0.280; P(DSO coherent)=0.280; P(both coherent)=0.081; P(agreement | both coherent)=0.576; P(dissociated)=0.034
+  Weak bridges (kappa_w=2, kappa_b=0.25): P(PTSD coherent)=0.903; P(DSO coherent)=0.903; P(both coherent)=0.817; P(agreement | both coherent)=0.576; P(dissociated)=0.346
+Strong bridges (kappa_w=2, kappa_b=1.5): P(PTSD coherent)=0.977; P(DSO coherent)=0.977; P(both coherent)=0.957; P(agreement | both coherent)=0.995; P(dissociated)=0.005
+
+All CPTSD example figures generated.

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+*.png
+!docs/**/*.png
+!paper/figures/*.png
+.venv/
+
+reproducibility/run_logs/*.tmp
+*.prof
+coverage.xml

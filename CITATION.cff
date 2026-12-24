@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use dynamic_potts in your research, please cite it along with the methodological sources below."
+title: "dynamic_potts: Dynamic Potts (categorical) probabilistic network modeling"
+type: software
+authors:
+  - name: "REPLACE WITH VERIFIED AUTHOR NAME(S) BEFORE PUBLIC RELEASE"
+version: 0.2.2
+license: MIT
+keywords: [network psychometrics, Potts model, categorical data, network dynamics, psychology]

@@ -1,0 +1,24 @@
+Partition function Z = 14.3557
+Exact Boltzmann probabilities (configuration -> probability):
+  (0,0) -> 0.1713
+  (0,1) -> 0.0894
+  (0,2) -> 0.1207
+  (1,0) -> 0.0543
+  (1,1) -> 0.1403
+  (1,2) -> 0.0851
+  (2,0) -> 0.0600
+  (2,1) -> 0.0697
+  (2,2) -> 0.2093
+
+Stationarity  pi^T K = pi^T : max|dev| = 2.78e-17  (passed: True)
+Detailed balance             : max asym = 6.94e-18  (passed: True)
+
+Simulated vs exact over 540,000 recorded updates:
+  total-variation distance = 0.0017  (Monte Carlo tolerance 0.01)
+  config (2,2): exact 0.2093  simulated 0.2084
+  config (0,0): exact 0.1713  simulated 0.1707
+  config (1,1): exact 0.1403  simulated 0.1403
+  config (0,2): exact 0.1207  simulated 0.1211
+  config (0,1): exact 0.0894  simulated 0.0899
+
+Verification passed.

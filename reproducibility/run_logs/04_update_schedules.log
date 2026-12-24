@@ -1,0 +1,8 @@
+              random: TV(simulated, Boltzmann) = 0.0172
+          sequential: TV(simulated, Boltzmann) = 0.0144
+  random_permutation: TV(simulated, Boltzmann) = 0.0051
+            parallel: TV(simulated, Boltzmann) = 0.1340
+
+Direct long-run parallel-kernel TV distance = 0.1436
+(Asynchronous and sweep schedules agree with the exact distribution;
+ the parallel kernel does not — as documented and tested.)

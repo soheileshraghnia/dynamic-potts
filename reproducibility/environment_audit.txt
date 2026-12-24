@@ -1,0 +1,9 @@
+Python: 3.13.5
+Platform: Linux-6.18.55-x86_64-with-glibc2.41
+numpy: 2.3.5
+scipy: 1.17.0
+matplotlib: 3.10.8
+pytest: 9.0.2
+python-docx: 1.2.0
+Pillow: 12.3.0
+dynamic-potts: not installed in audit environment

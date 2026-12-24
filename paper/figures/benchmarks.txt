@@ -1,0 +1,5 @@
+N=5: 0.0287 ms per node update
+N=10: 0.0269 ms per node update
+N=20: 0.0308 ms per node update
+N=40: 0.0327 ms per node update
+N=80: 0.0733 ms per node update

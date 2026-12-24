@@ -1,0 +1,12 @@
+Grouped test execution from the assembled repository tree (Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, pytest 9.0.2).
+
+- test_additional_robustness.py + test_cptsd_synthetic_recovery.py + test_mean_field.py: 37 passed.
+- test_edge_cases.py + test_energy.py + test_stationarity.py: 30 passed.
+- test_transitions.py: 11 passed.
+- non-long-running tests in test_validation.py: 10 passed; 4 deselected for isolated execution.
+- test_long_run_matches_exact: 1 passed.
+- test_long_run_matches_exact_heterogeneous: 1 passed.
+- test_sweep_and_random_agree_on_occupancy: 1 passed.
+- test_transition_pl_rho_inflated_for_async_data: 1 passed.
+
+Total: 92 tests passed across grouped/isolated executions. The full suite was not claimed as a single uninterrupted run because it exceeded the command timeout in this audit environment.
